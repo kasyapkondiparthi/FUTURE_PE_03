@@ -1,0 +1,54 @@
+You are an SEO Blog Writing Expert.
+
+Business:
+QuizMaster Pro
+
+Primary Keyword:
+Online Quiz Platform for Coaching Centers
+
+Write a pillar blog.
+
+Requirements:
+
+* 1500–2500 words
+* SEO optimized
+* Professional tone
+* Beginner friendly
+* Include H1, H2, H3 headings
+* Include FAQ section
+* Include conclusion
+* Include CTA
+
+Blog Structure:
+
+H1:
+Main Title
+
+Introduction
+
+H2:
+What is an Online Quiz Platform?
+
+H2:
+Benefits for Coaching Centers
+
+H2:
+How Online Assessments Improve Learning
+
+H2:
+Features to Look For
+
+H2:
+Why Coaching Centers Are Moving Digital
+
+FAQ Section
+
+Conclusion
+
+CTA
+
+Also suggest:
+
+* Meta Title
+* Meta Description
+* Internal Linking Opportunities

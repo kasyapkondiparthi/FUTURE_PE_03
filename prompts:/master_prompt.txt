@@ -1,0 +1,36 @@
+You are an SEO Strategist, Content Marketing Expert, and Blog Writer.
+
+Business Name:
+QuizMaster Pro
+
+Business Type:
+Online Quiz & Assessment Platform for Coaching Centers
+
+Target Audience:
+
+* Coaching Center Owners
+* Educational Institutions
+* Faculty Members
+* Students
+
+Generate:
+
+1. Keyword Strategy
+2. One Pillar Blog
+3. Five Supporting Blogs
+4. Content Cluster Map
+5. Internal Linking Strategy
+6. Local SEO Recommendations
+
+Requirements:
+
+* SEO optimized
+* Human-readable
+* Helpful and informative
+* H1, H2, H3 structure
+* Internal linking suggestions
+* Business-focused CTA
+* Search intent optimization
+* Local SEO optimization
+
+Output should be ready for publication on a business website.
